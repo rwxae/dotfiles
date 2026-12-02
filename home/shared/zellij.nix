@@ -44,9 +44,7 @@ in
                 _children = [
                   {
                     LaunchOrFocusPlugin = {
-                      # TODO: https://github.com/zellij-org/zellij/issues/3409
-                      # _args = [ "room" ];
-                      _args = [ "file:${config.xdg.configHome}/zellij/plugins/room.wasm" ];
+                      _args = [ "room" ];
                       _children = [
                         {
                           in_place = true;
