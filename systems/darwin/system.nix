@@ -11,10 +11,11 @@
       CustomUserPreferences = {
         "com.apple.symbolichotkeys" = {
           AppleSymbolicHotKeys = {
-            # Show Spotlight search (disable)
-            "64" = {
-              enabled = false;
-            };
+            "32".enabled = false;
+            "35".enabled = false;
+            "52".enabled = false;
+            "64".enabled = false;
+            "190".enabled = false;
           };
         };
       };
