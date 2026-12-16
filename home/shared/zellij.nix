@@ -1,30 +1,4 @@
-{ config, pkgs, ... }:
-
-let
-  wasmPkgs = pkgs.pkgsCross.wasm32-wasip1;
-  # TODO: Add this plugin in nixpkgs and use via zellijPlugins
-  zellij-room = wasmPkgs.rustPlatform.buildRustPackage (finalAttrs: {
-    pname = "zellij-room";
-    version = "1.2.1";
-
-    src = pkgs.fetchFromGitHub {
-      owner = "rvcas";
-      repo = "room";
-      tag = "v${finalAttrs.version}";
-      hash = "sha256-KHCt4U0uqK/qkTGq2/Jf5bqBBhVDqAgFh80RPpU/KY0=";
-    };
-
-    nativeBuildInputs = [ wasmPkgs.lld ];
-
-    installPhase = ''
-      cp target/wasm32-wasip1/release/room.wasm $out
-    '';
-
-    env.RUSTFLAGS = "-C linker=wasm-ld";
-
-    cargoHash = "sha256-CtaMzE72YV/DPPhjxL6LCvA03J8MneSOnMdy4mkyXvE=";
-  });
-in
+{ pkgs, ... }:
 
 {
   programs.zellij = {
@@ -62,8 +36,8 @@ in
       session_serialization = false;
       show_startup_tips = false;
     };
-    plugins = [
-      zellij-room
+    plugins = with pkgs.zellijPlugins; [
+      room
     ];
     layouts = {
       main.layout._children = [
