@@ -6,7 +6,6 @@
     ./chromium.nix
     ./discord.nix
     ./hyprland.nix
-    ./mpvpaper.nix
     ./noctalia.nix
     ./obs.nix
     ./packages.nix
