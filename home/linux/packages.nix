@@ -7,7 +7,7 @@
     prismlauncher
     heroic
     vial
-    nemo
+    luciole
     r2modman
 
     # CLI

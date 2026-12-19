@@ -98,8 +98,8 @@
 
         window_rule = [
           {
-            match.class = "nemo";
-            float = true;
+            match.class = "dev.noctalia.luciole";
+            workspace = "name:e";
           }
           {
             match.class = "thunderbird";
