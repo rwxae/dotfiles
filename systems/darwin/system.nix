@@ -14,6 +14,17 @@
             "32".enabled = false;
             "35".enabled = false;
             "52".enabled = false;
+            "61" = {
+              enabled = true;
+              value = {
+                parameters = [
+                  32
+                  49
+                  1835008
+                ];
+                type = "standard";
+              };
+            };
             "64".enabled = false;
             "190".enabled = false;
           };
@@ -81,10 +92,10 @@
       remapCapsLockToEscape = true;
       userKeyMapping = [
         # Remap Right Command to Control
-        {
-          HIDKeyboardModifierMappingSrc = 30064771303;
-          HIDKeyboardModifierMappingDst = 30064771296;
-        }
+        # {
+        #   HIDKeyboardModifierMappingSrc = 30064771303;
+        #   HIDKeyboardModifierMappingDst = 30064771296;
+        # }
       ];
     };
   };
